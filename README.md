@@ -4,3 +4,7 @@ Repezytorium do cwiczen z Git i Github
 ## sekcja 1
 Pierwsza sekcja README
 
+## sekcja 2
+Druga sekcja README
+
+
