@@ -10,3 +10,4 @@ Druga sekcja README
 ## sekcja 3
 Trzecia sekcja README
 
+Zmiana w galezi test
