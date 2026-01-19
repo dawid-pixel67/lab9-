@@ -7,4 +7,6 @@ Pierwsza sekcja README
 ## sekcja 2
 Druga sekcja README
 
+## sekcja 3
+Trzecia sekcja README
 
